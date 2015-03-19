@@ -1,0 +1,1 @@
+The xnet project will try to make it easier to build and run executable schemas to model the control of motor processes, as in ([Naraynan, 2010](http://www.chaz.org/Courses/Sapir_Whorf/counterfactuals_and_innovation.pdf)) or ([Barrett, 2010](http://leon.barrettnexus.com/papers/leon-barrett-dissertation.pdf)). 
