@@ -14,13 +14,16 @@ The basic control flow passes through these states:
 * ongoing: execution of the main process is in progress, and is pending completion
 * done:  execution is complete; the x-schema exits
 
-The transitions between states are also named:
-* prepare: evaluate the 
-* start: 
-* finish: 
+In the general control flow, the transitions between states are also named:
+* prepare: evaluate the preconditions of the x-schema 
+* start: begin execution of the main process
+* finish: complete execution of the main process
 
- 
+The name of a transition is a verb, and a state can generally be thought of as the past-tense of the verb of the previous transition: enable/enabled, prepare/prepared (ready), start/started (ongoing), finish/finished (done).  For domain-specific x-schemas, states and transitions may not always be named, but for the general control flow the names capture the key semantics.  The functions provided by the xschema project are an implementation of the ideas expressed by these names.             
+
 We propose that these core steps are present in every x-schema: 
 [[images/basic-control.png]]
 
-Depending on the details of the process being modeled 
+Depending on the details of the process being modeled, additional transitions and states may be added to capture relevant conditions:
+
+
