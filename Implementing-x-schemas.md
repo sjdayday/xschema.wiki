@@ -1,1 +1,1 @@
-[[Home | back]]
+[back](https://github.com/sjdayday/xschema/wiki/Home)
