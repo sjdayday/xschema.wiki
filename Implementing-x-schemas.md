@@ -2,4 +2,11 @@
 
 ## Implementing x-schemas
 
-An x-schema is implemented as a Petri net.  This means that any x-schema can be built from Petri net primitives, e.g., as implemented in 
+An x-schema is implemented as a Petri net.  This means that any x-schema can be built from Petri net primitives, e.g., as implemented in [PIPECore](https://github.com/sarahtattersall/PIPECore/tree/hierarchical-nets).  However, we propose to make the semantics of x-schemas explicit, to support at least the following use cases: 
+* create an x-schema dynamically
+* expand the ongoing process of an x-schema, replacing it with the contents of another x-schema
+* expand a single transition, replacing it with the contents of one or more other x-schemas
+* link two x-schemas through a common state, such that marking the state in one x-schema also marks it in the other schema 
+
+There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as requested. 
+
