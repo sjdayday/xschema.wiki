@@ -11,3 +11,10 @@ An x-schema is implemented as a Petri net.  This means that any x-schema can be 
 
 There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as requested. 
 
+### Create x-schema dynamically
+
+An x-schema may exist as a pre-built Petri net, but may also be created programmatically.  All Petri net functions are available via API's in PIPECore; the x-schema project will add mechanisms to simplify the construction of Petri nets that also function as x-schemas.
+
+Suppose that we wish to create an x-schema called Grasp, to model the process of using the hand to grasp an object.  We begin by creating a basic control schema:
+
+  
