@@ -25,5 +25,12 @@ We propose that these core steps are present in every x-schema:
 [[images/basic-control.png]]
 
 Depending on the details of the process being modeled, additional transitions and states may be added to capture relevant conditions:
-
+* enable / disable:  transitions to handle cases where initial activation may not be automatic
+* cancel / canceled:  transition / state to handle cases where the requester desires to stop execution of the main process before it starts
+* suspend / suspended:  transition / state to handle cases where some event(s) interrupt the ongoing execution of the main process.  
+* suspended / resume:  state / transition to handle the resumption of a main process that was previously interrupted; capturing the notion of "beginning where we left off".
+* suspended / restart:  state / transition to handle the restart from the ready state of a main process that was previously interrupted; capturing the notion of "starting over from the beginning". 
+* iterate : transition to handle the repeated execution of the main process multiple times.
+* [suspended] / stop / stopped:  transition / state to handle cases where the requester desires to stop execution of the main process before it completes, either directly, or following a previous interruption.  
+* undo / undone:  transition / state to handle cases where the requester desires that the effects of a previously completed x-schema be reversed. 
 
