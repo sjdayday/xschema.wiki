@@ -5,3 +5,5 @@ An x-schema may exist as a pre-built Petri net, but may also be created programm
 Suppose that we wish to create an x-schema called Grasp, to model the process of using the hand to grasp an object.  We begin by creating a basic control x-schema:
 
 [[images/basic-control.png]]
+
+[expand the ongoing process of an x-schema](Expand ongoing process as an x-schema )
