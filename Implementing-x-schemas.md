@@ -31,7 +31,7 @@ This is implemented through the use of [merge places](https://github.com/sjdayda
 
 [[images/grasp2.png]]
 
-At execution time, the Grasp and Close_hand Petri nets are converted to a single executable Petri net.  The away places are dropped from the net, and the arcs to or from the away places are re-drawn to or from the home places.
+At execution time, the Grasp and Close_hand Petri nets are converted to a single executable Petri net.  The away places are dropped from the net, and the arcs to or from the away places are re-drawn to or from the home places.  To establish unique ids in the executable Petri net, the ids are prefixed with the Petri net names, in hierarchical sequence.  In the example below, this has been shown only for the two home places, Grasp.Close_hand.P0 and Grasp.Close_hand.P4. 
 
 [[images/grasp3.png]]
 
