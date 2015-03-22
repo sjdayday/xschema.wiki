@@ -6,6 +6,7 @@ An x-schema is implemented as a Petri net.  This means that any x-schema can be 
 * create an x-schema dynamically
 * expand the ongoing process of an x-schema, replacing it with the contents of another x-schema
 * expand a single transition, replacing it with the contents of one or more other x-schemas
+* add optional standard semantics to an x-schema, e.g., suspend / suspended, cancel / canceled, etc.  
 * link two x-schemas through a common state, such that marking the state in one x-schema also marks it in the other schema 
 
 There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as requested. 
