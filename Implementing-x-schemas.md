@@ -1,1 +1,1 @@
-(back)[[Home]]
+[[Home | back]]
