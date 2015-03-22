@@ -1,4 +1,4 @@
-### Create x-schema dynamically
+[back](Implementing-x-schemas)
 
 An x-schema may exist as a pre-built Petri net, but may also be created programmatically.  All Petri net functions are available via API's in PIPECore; the x-schema project will add mechanisms to simplify the construction of Petri nets that also function as x-schemas.
 
