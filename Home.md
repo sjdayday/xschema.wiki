@@ -24,7 +24,9 @@ The name of a transition is a verb, and a state can generally be thought of as t
 We propose that these core steps are present in every x-schema: 
 [[images/basic-control.png]]
 
-Depending on the details of the process being modeled, additional transitions and states may be added to capture relevant conditions:
+### Optional standard semantics 
+
+Depending on the details of the process being modeled, additional standard transitions and states may optionally be added to capture relevant conditions:
 * enable / disable:  transitions to handle cases where initial activation may not be automatic
 * cancel / canceled:  transition / state to handle cases where the requester desires to stop execution of the main process before it starts
 * suspend / suspended:  transition / state to handle cases where some event(s) interrupt the ongoing execution of the main process.  
