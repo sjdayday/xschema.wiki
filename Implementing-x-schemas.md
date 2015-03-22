@@ -15,6 +15,15 @@ There are other x-schema capabilities defined in the literature; we propose to s
 
 An x-schema may exist as a pre-built Petri net, but may also be created programmatically.  All Petri net functions are available via API's in PIPECore; the x-schema project will add mechanisms to simplify the construction of Petri nets that also function as x-schemas.
 
-Suppose that we wish to create an x-schema called Grasp, to model the process of using the hand to grasp an object.  We begin by creating a basic control schema:
+Suppose that we wish to create an x-schema called Grasp, to model the process of using the hand to grasp an object.  We begin by creating a basic control x-schema:
+
+[[images/basic-control.png]]
+
+### Expand ongoing process as an x-schema 
+
+So far, the Grasp x-schema is completely abstract.  The main action of Grasp involves closing the hand around the target object.  Suppose we have a previously built x-schema, Close_hand, which we will invoke as the ongoing process of Grasp.  This means replacing a set of Petri net components, the Ongoing state and its prior and successor transitions, Start and Finish, with the Close_hand x-schema:  
+
+[[images/grasp1.png]]
+ 
 
   
