@@ -31,4 +31,9 @@ This is implemented through the use of [merge places](https://github.com/sjdayda
 
 [[images/grasp2.png]]
 
+At execution time, the Grasp and Close_hand Petri nets are converted to a single executable Petri net.  The away places are dropped from the net, and the arcs to or from the away places are re-drawn to or from the home places.
+
+[[images/grasp3.png]]
+
+
   
