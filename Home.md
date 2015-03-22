@@ -34,3 +34,5 @@ Depending on the details of the process being modeled, additional transitions an
 * [suspended] / stop / stopped:  transition / state to handle cases where the requester desires to stop execution of the main process before it completes, either directly, or following a previous interruption.  
 * undo / undone:  transition / state to handle cases where the requester desires that the effects of a previously completed x-schema be reversed. 
 
+[[Implementing x-schemas]]
+
