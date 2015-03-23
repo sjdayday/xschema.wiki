@@ -1,7 +1,7 @@
 ## Executable Schemas
 
 The xschema project will implement simulation semantics as executable schemas (x-schemas) over the basic Petri net functions provided by [PIPECore](https://github.com/sarahtattersall/PIPECore/tree/hierarchical-nets). Executable schemas model process control as "_parameterized_ routines with internal state that execute when invoked" ([Narayanan, 1997](http://scholar.google.co.uk/scholar?hl=en&as_sdt=0,5&cluster=16266497797916872134)); see also
-([Naraynan, 2010](http://www.chaz.org/Courses/Sapir_Whorf/counterfactuals_and_innovation.pdf)) or ([Barrett, 2010](http://leon.barrettnexus.com/papers/leon-barrett-dissertation.pdf)).
+([Naraynan, 2010](http://www.chaz.org/Courses/Sapir_Whorf/counterfactuals_and_innovation.pdf)) and ([Barrett, 2010](http://leon.barrettnexus.com/papers/leon-barrett-dissertation.pdf)).
 
 ### Simulation Semantics 
 
