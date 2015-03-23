@@ -5,7 +5,7 @@ Depending on the details of a domain, we may need additional logic, much of whic
 
 [[images/close_hand.png]]   
 
-This flow handles normal processing, but to be realistic needs some ability to handle errors.  Perhaps Close_hand sometimes misses the target object, an event that is detected by the robotic component or simulator.  We add a Missed external input place, and use the standard Suspend semantics to interrupt the ongoing process.  When the Missed place is marked, the Suspend transition will fire, and Close_hand will be Suspended.
+This flow handles normal processing, but to be realistic needs some ability to handle errors.  Perhaps Close_hand sometimes misses the target object, an event that is detected by the robotic component or simulator.  We add a Missed external input place, and use the standard Suspend semantics to interrupt the ongoing process.  When the Missed place is marked, the Suspend transition will fire, and Close_hand will be Suspended.  (_To simplify the depiction of Grasp, the Prepare transition has been left unexpanded._)
 
 [[images/grasp4.png]]   
   
@@ -20,6 +20,7 @@ Finally, we [link the two x-schemas](Link two x-schemas) through the Suspended s
 At execution time, the executable Petri net will look like this: 
 
 [[images/grasp7.png]]
+
 
    
  
