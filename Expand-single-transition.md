@@ -12,6 +12,8 @@ Initially, Pre-shape is just the basic control flow.  As it replaces the Prepare
 Next, we repeat the expand process for the Approach x-schema, with one difference.  The default semantics of a single transition is that the x-schema(s) that replace the transition must all complete before the transition marks the outbound place.  Instead of adding a new transition at the beginning and end of Approach, we add arcs to the same transitions that were added for Pre-shape, so both x-schemas begin from the same transition and end at the same transition.  This implements "and" logic; the Prepare transition is complete when both Pre-shape and Approach are complete. 
 
 [[images/transition3.png]]
+
+[[Add optional standard semantics]]
  
 
   
