@@ -13,4 +13,16 @@ If Close_hand is Suspended, the overall Grasp schema needs to react.  In this ca
 
 [[images/grasp5.png]]   
 
+Finally, we [link the two x-schemas](Link two x-schemas) through the Suspended state in Close_hand, which becomes a merge place, driving the Suspend transition in Grasp:
+
+[[images/grasp6.png]]   
+
+At execution time, the executable Petri net will look like this: 
+
+[[images/grasp7.png]]
+
+   
+ 
+  
+
 
