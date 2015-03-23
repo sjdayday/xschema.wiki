@@ -1,5 +1,4 @@
-[home](https://github.com/sjdayday/xschema/wiki/Home)
-<br>
+[home](https://github.com/sjdayday/xschema/wiki/Home) or
 [back](Expand ongoing process as an x-schema )
 
 In addition to expanding the ongoing process, any other single transition can be expanded.  In the case of Grasp, before we are ready to Close_hand, we must pre-shape the hand while approaching the object.  We model this as the Prepare transition, beginning with Pre-shape:
