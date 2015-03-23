@@ -1,7 +1,5 @@
 [back](https://github.com/sjdayday/xschema/wiki/Home)
 
-## Implementing x-schemas
-
 An x-schema is implemented as a Petri net.  This means that any x-schema can be built from Petri net primitives, e.g., as implemented in [PIPECore](https://github.com/sarahtattersall/PIPECore/tree/hierarchical-nets).  However, we propose to make the semantics of x-schemas explicit, to support the following use cases.  As an example, we will build an x-schema to model grasping an object. 
 * [create an x-schema dynamically](Create x-schema dynamically)
 * [expand the ongoing process of an x-schema](Expand ongoing process as an x-schema ), implementing the ongoing process as the execution of another x-schema
