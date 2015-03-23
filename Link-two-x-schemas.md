@@ -9,4 +9,6 @@ At execution time, the Grasp and Close_hand Petri nets are converted to a single
 
 [[images/grasp3.png]]
 
+[[Expand single transition]]
+
 
