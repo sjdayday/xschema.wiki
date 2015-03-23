@@ -9,7 +9,7 @@ An x-schema is implemented as a Petri net.  This means that any x-schema can be 
 * add optional standard semantics to an x-schema, e.g., suspend / suspended, cancel / canceled, etc.  
 * link two x-schemas through a common state, such that marking the state in one x-schema also marks it in the other schema 
 
-There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as requested. 
+There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as necessary. 
 
 In addition to expanding the ongoing process, any other single transition can be expanded.  In the case of Grasp, before we are ready to Close_hand, we must pre-shape the hand while approaching the object.  We model this as the Prepare transition, beginning with Pre-shape:
 
