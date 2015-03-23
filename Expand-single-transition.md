@@ -6,7 +6,7 @@ In addition to expanding the ongoing process, any other single transition can be
 
 [[images/transition1.png]]
 
-Initially, Pre-shape is just the basic control flow.  As it replaces the Prepare transition, we add a transition to either end of the basic control flow, and connect the arcs from Enabled and to Ready to the corresponding transitions.
+Initially, Pre-shape is just the basic control flow.  As it replaces the Prepare transition, we add a transition to either end of the basic control flow, and connect the arcs from the Enabled state and to the Ready state, to the corresponding transitions.
 
 [[images/transition2.png]]
  
