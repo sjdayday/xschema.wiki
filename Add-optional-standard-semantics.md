@@ -21,7 +21,7 @@ At execution time, the executable Petri net will look like this:
 
 [[images/grasp7.png]]
 
-
+[home](https://github.com/sjdayday/xschema/wiki/Home)
    
  
   
