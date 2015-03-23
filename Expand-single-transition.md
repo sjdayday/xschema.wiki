@@ -13,6 +13,8 @@ Next, we repeat the expand process for the Approach x-schema, with one differenc
 
 [[images/transition3.png]]
 
+_Note that Pre-shape and Approach are both left abstract in this example; in a real implementation, each would have additional places and transitions to model their particular operations._
+
 [[Add optional standard semantics]]
  
 
