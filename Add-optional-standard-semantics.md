@@ -17,11 +17,13 @@ Next, we [link the two x-schemas](Link two x-schemas) through the Suspended stat
 
 [[images/grasp6.png]]   
 
-The caller wants to know if Grasp has ended normally (Done), or is Suspended, so we make Suspended an [external output place]
+The caller wants to know if Grasp has ended normally (Done), or is Suspended, so we make Suspended an [external output place](https://github.com/sjdayday/PIPECore/wiki/External-Interfaces#external-places).  This enables the caller to listen for any changes to the marking of Suspended.
+
+[[images/grasp7.png]]   
 
 At execution time, the executable Petri net will look like this: 
 
-[[images/grasp7.png]]
+[[images/grasp8.png]]
 
 [home](https://github.com/sjdayday/xschema/wiki/Home)
    
