@@ -13,7 +13,9 @@ Next, we repeat the expand process for the Approach x-schema, with one differenc
 
 [[images/transition3.png]]
 
-_Note that Pre-shape and Approach are both left abstract in this example; in a real implementation, each would have additional places and transitions to model their particular operations._
+The implementation of expanding a single transition uses merge places to [link](link-two-x-schemas) the parent Petri net to each of the child Petri nets, just as was done for Grasp and Close_hand.
+
+[[images/transition4.png]]
 
 [[Add optional standard semantics]]
  
