@@ -1,3 +1,5 @@
+[home](https://github.com/sjdayday/xschema/wiki/Home) or
+[back](Pass parameters)
 
 ## Questions
 
@@ -17,3 +19,6 @@ I've given no thought to what an x-schema UI would look like.  I've not yet star
 * Feedback would be useful.
 * Malte will try to follow the code example to see if he can make useful progress implementing x-schemas just using existing PIPEcore capabilities.  His experience should identify gaps in the approach.
 * First pass at the code, based on the code example, and Malte's experience.  Not sure when I'll get to this. 
+
+[home](https://github.com/sjdayday/xschema/wiki/Home) or
+[back](Pass parameters)
