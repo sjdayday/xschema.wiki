@@ -25,7 +25,7 @@ At execution time, the executable Petri net will look like this:
 
 [[images/grasp8.png]]
 
-[Pass parameters]
+[[Pass parameters]]
    
  
   
