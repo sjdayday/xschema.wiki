@@ -1,0 +1,1 @@
+The simplest way to pass a parameter to any Petri net is to define a place whose marking with some number of tokens is treated as a parameter for the execution of the Petri net.  A caller can mark such an  
