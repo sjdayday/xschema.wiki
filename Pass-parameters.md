@@ -8,7 +8,7 @@ In the case of [external transitions](https://github.com/sjdayday/PIPECore/wiki/
 
 [[images/grasp1.png]]
 
-Since an object can be anything, this is the most general way to pass parameters to an external transition.  A more specific mechanism is to pass a JSON object to the external transition.  The key / value structure of JSON is a natural way to pass parameters.  To illustrate this, we add an external transition to the Approach x-schema.  When this transition fires, it reads the JSON parameters, and then updates them, providing the client a simple way to see the results of its execution.  (An external transition also has access to the entire executable Petri net, so it could also mark one or more places.  This is both a mechanism to affect subsequent execution and another way to return results to the client.)   
+Since an object can be anything, this is the most general way to pass parameters to an external transition.  A more specific mechanism is to pass a JSON object to the external transition.  The key / value structure of JSON is a natural way to pass parameters.  To illustrate this, we add an external transition, TestingApproachExternalTransition, to the Approach x-schema.  When this transition fires, it reads the JSON parameters, and then updates them, providing the client a simple way to see the results of its execution.  (An external transition also has access to the entire executable Petri net, so it could also mark one or more places.  This is both a mechanism to affect subsequent execution and another way to return results to the client.)   
 
 [[images/transition5.png]]
 
