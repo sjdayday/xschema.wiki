@@ -13,7 +13,8 @@ Some functions could be implemented without too much effort.  "Merge arcs" (usin
 The PetriNetRunner in PIPECore is single-threaded.  There is no reason a client cannot start multiple runners, each with its own Petri net, but I haven't thought through what would happen if multiple clients need access to the same Petri net, or a client needs to continue executing while the Petri net is running.
 1. What about a user interface?  
 I've given no thought to what an x-schema UI would look like.  I've not yet started updating the existing PIPE GUI to handle the new functions in PIPECore.  Malte has some ideas about a simple way to depict executable Petri nets, which would be very useful. 
-1. Can the standard semantics really be optional?  Our approach was to make only the basic control required (from Enabled to Done), and allow all the other semantics to be added as needed for a given x-schema.  We preferred this to the alternative of always defining all the places and transitions of the entire semantics for every x-schema, for several reasons:  
+1. Can the standard semantics really be optional?  
+Our approach was to make only the basic control required (from Enabled to Done), and allow all the other semantics to be added as needed for a given x-schema.  We preferred this to the alternative of always defining all the places and transitions of the entire semantics for every x-schema, for several reasons:  
 
 * Defining everything every time seems too heavyweight.
 * Having all states for every x-schema seems to imply that each state might make sense for every x-schema, which is probably not realistic.
