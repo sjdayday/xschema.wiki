@@ -1,0 +1,6 @@
+
+## Questions
+
+1. Are these functions sufficient to do useful work?  Malte and I think this is a workable beginning; we'll see how it goes when we try to do real work.    
+1. How soon do we need the x-schema project? I will be building x-schemas for my dissertation.  Initially, I will build them by hand as in the code example.  My guess is that will be sufficient for my purposes.  Malte has said he will work along the lines in the code example.  We'll see how far that goes; it may become unworkably complex, which would be a motivation to start sooner on the project.  
+1. How much work is this?  Some functions could be implemented without too much effort.  "Merge arcs" (using merge places to link two x-schemas) seems like a small and useful extension to PIPECore itself.  Bare-bones implementations of expanding a single transition and expanding the ongoing process would not take too long.  Making them robust won't be trivial, as the error detection and corner cases will likely take significant time.  
