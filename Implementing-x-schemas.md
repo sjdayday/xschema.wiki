@@ -7,5 +7,7 @@ An x-schema is implemented as a Petri net.  This means that any x-schema can be 
 * [expand a single transition](Expand single transition), replacing it with the contents of one or more other x-schemas
 * [add optional standard semantics to an x-schema](Add optional standard semantics), e.g., suspend / suspended, cancel / canceled, etc.  
 
+[This example](https://github.com/sjdayday/xschema/blob/master/src/test/java/edu/berkeley/icsi/xschema/GraspExampleTest.java) shows how the Grasp x-schema can be implemented using the existing PIPECore functions.  The example code is lengthy and prone to errors; the goal of this project is to make building such x-schemas simpler and more robust.  
+
 There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as necessary. 
 
