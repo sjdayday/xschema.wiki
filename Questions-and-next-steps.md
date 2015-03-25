@@ -11,3 +11,9 @@ Some functions could be implemented without too much effort.  "Merge arcs" (usin
 The PetriNetRunner in PIPECore is single-threaded.  There is no reason a client cannot start multiple runners, each with its own Petri net, but I haven't thought through what would happen if multiple clients need access to the same Petri net, or a client needs to continue executing while the Petri net is running.
 1. What about a user interface?  
 I've given no thought to what an x-schema UI would look like.  I've not yet started updating the existing PIPE GUI to handle the new functions in PIPECore.  Malte has some ideas about a simple way to depict executable Petri nets, which would be very useful.   
+
+## Next steps
+
+* Feedback would be useful.
+* Malte will try to follow the code example to see if he can make useful progress implementing x-schemas just using existing PIPEcore capabilities.  His experience should identify gaps in the approach.
+* First pass at the code, based on the code example, and Malte's experience.  Not sure when I'll get to this. 
