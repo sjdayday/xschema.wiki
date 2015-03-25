@@ -6,6 +6,7 @@ An x-schema is implemented as a Petri net.  This means that any x-schema can be 
 * [link two x-schemas](Link two x-schemas) through a common state, such that marking the state in one x-schema also marks it in the other schema 
 * [expand a single transition](Expand single transition), replacing it with the contents of one or more other x-schemas
 * [add optional standard semantics to an x-schema](Add optional standard semantics), e.g., suspend / suspended, cancel / canceled, etc.  
+* [pass parameters to an x-schema](Pass parameters); optionally, the parameters may be updated by the x-schema and the updates read by the caller.   
 
 There are other x-schema capabilities defined in the literature; we propose to start with these, and add more capabilities as necessary. 
 
