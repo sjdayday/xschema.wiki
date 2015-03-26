@@ -19,6 +19,7 @@ Our approach was to make only the basic control required (from Enabled to Done),
 * Defining everything every time seems too heavyweight.
 * Having all states for every x-schema seems to imply that each state might make sense for every x-schema, which is probably not realistic.
 * Defining all the standard states and transitions is not sufficient to have a well-behaved x-schema, as additional places would have to be added to trigger each transition only under appropriate conditions.         
+1. "x-schema" or "x-net"?  
 
 ## Next steps
 
